@@ -1,0 +1,8 @@
+1B02    // MOV R3, #2
+F302    // OUT R3
+0301    // PUSH R3 
+1B04    // MOV R3, #4
+F302    // OUT R3
+0302    // POP R3
+F302    // OUT R3
+FFFF    // HALT
